@@ -1,11 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
-
-<!DOCTYPE Book SYSTEM "gapdoc.dtd" [
-  <#Include SYSTEM "_entities.xml">
-] >
-    
-<Book Name="LAGUNA">
-
 <TitlePage>
   <Title>&LAGUNA;</Title>
   <Subtitle>Lie AlGebras and UNits of group Algebras</Subtitle>
@@ -125,20 +117,3 @@ Mathematical Society and to the DAAD for the support of these visits.
 </Acknowledgements>
 
 </TitlePage>
-
-<TableOfContents/>
-
-<Body>
-
-<#Include SYSTEM "intro.xml">
-<#Include SYSTEM "example.xml">
-<#Include SYSTEM "theory.xml"> 
-<#Include SYSTEM "funct.xml">
-
-</Body>
-
-<Bibliography Databases="manual"/>
-
-<TheIndex/>
-
-</Book>
