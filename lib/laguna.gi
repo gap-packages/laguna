@@ -2339,7 +2339,7 @@ InstallMethod( IsLieCentreByMetabelian,
 ##  (The most general result to date may be found in the preprint
 ##  `Lie centre-by-metabelian group algebras over commutative rings',
 ##  available on the authors' WWW pages under
-##  http://www.mathematik.uni-jena.de/algebra/skripten/{\#}rossmanith.)
+##  https://doi.org/10.1006/jabr.2001.9132.)
 ##  This method uses
 ##  the classification, making it considerably faster than
 ##  the more elementary method which just calculates Lie commutators.
