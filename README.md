@@ -36,9 +36,9 @@ that led towards the final LAGUNA release.
 
 We are all very grateful to the members of the GAP team:  Thomas  Breuer,
 Willem  de Graaf,  Alexander  Hulpke,  Stefan Kohl,  Steve Linton,  Frank
-Luebeck,  Max Neunhoeffer  and many other colleagues  for hepful comments
-and advise. We acknowledge very much  Herbert Pahlings  for communicating 
-the  package  and  the  referee  for careful testing  LAGUNA  and  useful 
+Luebeck,  Max Neunhoeffer  and many other colleagues  for helpful comments
+and advice. We acknowledge very much  Herbert Pahlings  for communicating 
+the  package  and  the  referee  for careful testing  of LAGUNA  and  useful 
 suggestions.
 
 A part of the work on upgrading LAG  to  LAGUNA was  done  in 2002 during
@@ -47,7 +47,7 @@ Universities.  He would like to express his gratitude  to  Adalbert Bovdi
 and  Victor Bovdi,  Colin  Campbell,  Edmund Robertson and  Steve Linton,
 Wolfgang  Kimmerle,  Martin  Hertweck  and  Stefan  Kohl  for  their warm
 hospitality, and to the NATO Science Fellowship Programme, to the  London
-Mathematical Society and to the DAAD for the support of this visits.
+Mathematical Society and to the DAAD for the support of these visits.
 
 See the file CHANGES.md  for the details about changes  introduced in each 
 LAGUNA release.
