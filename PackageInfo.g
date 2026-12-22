@@ -71,7 +71,7 @@ Persons := [
     IsAuthor      := true,
     IsMaintainer  := true,
     Email         := "csaba.schneider@sztaki.hu",
-    WWWHome       := "http://www.sztaki.hu/~schneider",
+    WWWHome       := "https://schcs.github.io/WP/",
     PostalAddress := Concatenation( [
                      "Csaba Schneider\n",
                      "Informatics Laboratory\n",
