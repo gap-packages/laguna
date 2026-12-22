@@ -64,7 +64,7 @@ a bunch of warnings that show up if one starts GAP 4.11 with the
 ## 3.7.0 (2014-11-11)
 
 * Fixed a bug in PcPresentationOfNormalizedUnit that may cause
-  NaturalBijectionToPcNormalizedUnitGroup returning wrong results
+  NaturalBijectionToPcNormalizedUnitGroup to return wrong results
   for p>2 (reported by Urban Jezernik)
 
 ## 3.6.5 (2014-09-05)
@@ -93,7 +93,7 @@ Changes in 3.6.1 (May 2012), 3.6.2 (January 2013) and 3.6.3:
 ## 3.5.0 (2009-05)
 
 * Corrected handling of zero element in InverseOp
-* Speeded up PcNormalizedUnit by unsing collectors
+* Speeded up PcNormalizedUnit by using collectors
   and constructing the resulting group by GroupByRwsNC
   instead of PcGroupFpGroup
 
@@ -129,7 +129,7 @@ Changes in 3.6.1 (May 2012), 3.6.2 (January 2013) and 3.6.3:
   to the normalized unit group given by power-commutator presentation.
 * Operation PartialAugmentations returning a list of partial
   augmentations of an element of a group ring and corresponding
-  conjugacy classses (contributed by A.Tsapok).
+  conjugacy classes (contributed by A.Tsapok).
 * New attribute LieDerivedLength for Lie algebras
 * Computation of bicyclic units and of the bicyclic unit group.
 * Computation of the unitary subgroup of the normalized unit group
@@ -165,7 +165,7 @@ Changes in 3.6.1 (May 2012), 3.6.2 (January 2013) and 3.6.3:
 
 ## 3.2
 
-* Fully compatibile with the new package loading mechanism of GAP 4.4
+* Fully compatible with the new package loading mechanism of GAP 4.4
 (July 2003)
 
 ## 3.1 (2003-06)
@@ -189,7 +189,7 @@ Changes in 3.6.1 (May 2012), 3.6.2 (January 2013) and 3.6.3:
   - UnderlyingGroup
   - UnderlyingRing
   - UnderlyingField
-* New attributes of group rings elements:
+* New attributes of group ring elements:
   - Support
   - CoefficientsBySupport
   - TraceOfMagmaRingElement
@@ -222,7 +222,7 @@ Changes in 3.6.1 (May 2012), 3.6.2 (January 2013) and 3.6.3:
   - NaturalBijectionToNormalizedUnitGroup
   - NaturalBijectionToPcNormalizedUnitGroup
 * An attribute UnderlyingGroupRing for the groups of units to
-  remember the initial group ring, setted while construction of the
+  remember the initial group ring, set during construction of the
   (normalized) unit groups and their pc presentations.
 * An attribute GroupBases, storing representatives of conjugacy classes
   of group bases of the modular group algebra of a finite p-group
@@ -230,7 +230,7 @@ Changes in 3.6.1 (May 2012), 3.6.2 (January 2013) and 3.6.3:
   - NaturalMapping was renamed to Embedding (more standard in GAP name)
   - for modular group algebras of finite p-groups new attributes
     LieUpperNilpotencyIndex and LieLowerNilpotencyIndex were added
-* Added some attributes of groups, immportant in group rings theory:
+* Added some attributes of groups, important in group ring theory:
   - DimensionBasis
   - LieDimensionSubgroups
   - DihedralDepth
